@@ -1,57 +1,53 @@
-Hi, I'm Alfred 👋
+# Hi, I'm Alfred 👋
 
-💻 **About Me**
+## 💻 About Me
 
-- Technical Support Engineer working in a 24×7 environment
-- Learning DevOps & Cloud (AWS) step-by-step
-- Interested in Linux, Cloud Infrastructure, and Automation
-- Goal: Become a DevOps Engineer
-
----
-
-🚀 **Skills**
-
-- Linux Administration
-- AWS EC2
-- Nginx Web Server
-- Git & GitHub
-- Basic Networking (IP, DNS)
+- Technical Support Engineer working in a 24×7 environment  
+- Transitioning into DevOps & Cloud Engineering  
+- Hands-on experience with Linux servers and cloud deployments  
+- Focused on building real-world infrastructure projects  
 
 ---
 
-📂 **Projects**
+## 🚀 Skills
 
-🔹 **AWS EC2 Website Deployment**
-
-- Launched EC2 instance on AWS
-- Connected using SSH (EC2 Instance Connect)
-- Installed and configured Nginx
-- Deployed a static website
-
-👉 Project Link: https://github.com/Alfred-Johnson/aws-ec2-nginx-deployment
+- Linux Administration  
+- AWS EC2  
+- Nginx Web Server  
+- Git & GitHub  
+- Networking (IP, DNS, HTTP/HTTPS)  
 
 ---
 
-📈 **Currently Learning**
+## 📂 Projects
 
-- Domain & DNS Configuration
-- SSL (HTTPS) using Certbot
-- Real-world cloud deployment
-- Troubleshooting server issues
+🔹 Deployed cloud-based websites using AWS EC2, Nginx, custom domains, and HTTPS  
 
----
-
-🎯 **Career Goal**
-
-To become a skilled DevOps / Cloud Engineer and work on real-world infrastructure projects.
+👉 Check all my work here:  
+🔗 https://github.com/Alfred-Johnson?tab=repositories  
 
 ---
 
-📫 **Connect with Me**
+## 📈 Currently Learning
 
-- GitHub: https://github.com/Alfred-Johnson
-- LinkedIn: https://www.linkedin.com/in/alfred-johnson-b42a74298
+- Advanced DNS & Domain Management  
+- SSL (HTTPS) & Security Best Practices  
+- Reverse Proxy & Web Architecture  
+- CI/CD Pipelines (Upcoming)  
 
 ---
 
-⭐ Building projects daily and improving step-by-step
+## 🎯 Career Goal
+
+To become a DevOps / Cloud Engineer and work on scalable, production-level infrastructure.
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/Alfred-Johnson  
+- LinkedIn: https://www.linkedin.com/in/alfred-johnson-b42a74298  
+
+---
+
+⭐ Consistently building projects and improving practical DevOps skills
